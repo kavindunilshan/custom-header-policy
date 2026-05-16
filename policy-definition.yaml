@@ -1,6 +1,6 @@
 name: custom-header-policy
 displayName: Custom Header Policy
-version: v1.0.0
+version: v1
 
 parameters:
   type: object
